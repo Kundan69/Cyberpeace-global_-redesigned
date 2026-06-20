@@ -1,4 +1,4 @@
-import { Shield, Github, Twitter, Linkedin, Mail } from "lucide-react";
+import { Github, Twitter, Linkedin, Mail } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
@@ -12,13 +12,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
           {/* Brand Col */}
           <div className="lg:col-span-2 space-y-6">
-            <Link href="/" className="flex items-center gap-2 group inline-flex">
-              <div className="w-8 h-8 rounded-lg bg-primary/20 border border-primary/30 flex items-center justify-center text-primary group-hover:shadow-[0_0_15px_rgba(0,212,255,0.4)] transition-all">
-                <Shield className="w-5 h-5" />
-              </div>
-              <span className="font-display font-bold text-xl tracking-tight text-white">
-                Cyber<span className="text-primary">Peace</span>
-              </span>
+            <Link href="/" className="inline-flex group">
+              <img src="/cyberlogo.svg" alt="CyberPeace Global" className="h-8 w-auto opacity-80 group-hover:opacity-100 transition-opacity" style={{ filter: "brightness(0) invert(1)" }} />
             </Link>
             <p className="text-white/60 text-sm leading-relaxed max-w-sm">
               Building a resilient, trusted, and safe internet for everyone. The premium enterprise security platform for global peace.

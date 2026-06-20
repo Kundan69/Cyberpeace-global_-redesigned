@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "wouter";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
-import { Shield, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
@@ -43,13 +43,13 @@ export function Navbar() {
       }`}
     >
       <div className="container mx-auto px-4 h-20 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 group relative z-50" data-testid="link-home">
-          <div className="w-10 h-10 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary group-hover:bg-primary/20 transition-colors">
-            <Shield className="w-6 h-6" />
-          </div>
-          <span className="font-display font-bold text-xl tracking-tight text-white transition-transform group-hover:scale-[0.98]">
-            Cyber<span className="text-primary">Peace</span>
-          </span>
+        <Link href="/" className="flex items-center relative z-50 group" data-testid="link-home">
+          <img
+            src="/cyberlogo.svg"
+            alt="CyberPeace Global"
+            className="h-9 w-auto transition-opacity group-hover:opacity-90"
+            style={{ filter: "brightness(0) invert(1)" }}
+          />
         </Link>
 
         {/* Desktop Nav */}
