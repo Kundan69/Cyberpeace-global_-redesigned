@@ -1,0 +1,406 @@
+Prompt
+
+Build a complete production-ready redesign of the CyberPeace Global website. https://www.cyberpeace.global/ link 
+
+Reference Design Style:
+
+ Use the exact visual inspiration, layout quality, animations, spacing, typography, glassmorphism effects, gradients, card designs, navbar style, hero section aesthetics, and premium feel from the provided reference design.
+
+ Modern SaaS + Cybersecurity + Enterprise UI.
+
+ Similar quality level to Stripe, Vercel, Linear, Framer, and Palo Alto Networks.
+
+ Dark mode first design.
+
+ Fully responsive for desktop, tablet, and mobile.
+
+Brand
+
+Organization Name: CyberPeace Global
+
+Mission:
+Promoting cyber safety, digital peace, cyber awareness, digital trust, cybersecurity education, policy advocacy, cybercrime awareness, and responsible use of technology.
+
+Primary Theme:
+
+ Cybersecurity
+
+ Digital Trust
+
+ Global Impact
+
+ Innovation
+
+ AI Security
+
+Color Palette:
+
+ Deep Black
+
+ Midnight Blue
+
+ Electric Blue
+
+ Cyan
+
+ White
+
+ Subtle Purple Accents
+
+Typography:
+
+ Inter
+
+ Satoshi
+
+ Plus Jakarta Sans
+
+Website Structure
+
+1. Premium Navbar
+
+Include:
+
+ Logo
+
+ Home
+
+ About Us
+
+ Initiatives
+
+ Programs
+
+ Research
+
+ Resources
+
+ Events
+
+ Partners
+
+ Contact
+
+CTA Buttons:
+
+ Join Movement
+
+ Donate
+
+Features:
+
+ Glassmorphism navbar
+
+ Sticky navigation
+
+ Scroll effects
+
+ Animated underline
+
+ Mobile hamburger menu
+
+2. Hero Section
+
+Full screen hero.
+
+Include:
+
+Headline:
+
+"Building a Safer Digital World Through CyberPeace"
+
+Subheadline:
+
+Empowering citizens, governments, businesses and youth through cybersecurity awareness, digital trust and cyber resilience.
+
+Buttons:
+
+ Explore Initiatives
+
+ Partner With Us
+
+Visuals:
+
+ Animated globe
+
+ Cybersecurity network background
+
+ Floating AI particles
+
+ Interactive gradients
+
+ Smooth motion effects
+
+3. Impact Statistics Section
+
+Animated counters:
+
+ 50+ Countries Reached
+
+ 10M+ People Impacted
+
+ 1000+ Awareness Campaigns
+
+ 500+ Strategic Partners
+
+Animated number transitions.
+
+4. About CyberPeace Global
+
+Modern split layout.
+
+Include:
+
+ Mission
+
+ Vision
+
+ Values
+
+Timeline section showing growth journey.
+
+Interactive cards.
+
+5. Core Initiatives
+
+Create premium cards for:
+
+ Cyber Awareness
+
+ Digital Literacy
+
+ Child Online Safety
+
+ AI Governance
+
+ Cybercrime Prevention
+
+ Policy Advocacy
+
+ Capacity Building
+
+ Research & Innovation
+
+Hover animations.
+
+6. Programs & Projects
+
+Create project showcase grid.
+
+Each card contains:
+
+ Project image
+
+ Description
+
+ Impact
+
+ Learn More button
+
+Modern enterprise style.
+
+7. Research & Publications
+
+Interactive publication section.
+
+Features:
+
+ Search
+
+ Filter
+
+ Categories
+
+ Download buttons
+
+Card-based layout.
+
+8. Events & Conferences
+
+Display:
+
+ Upcoming Events
+
+ Global Summits
+
+ Workshops
+
+ Webinars
+
+Timeline design.
+
+Animated cards.
+
+9. Global Partners
+
+Logo wall.
+
+Auto-scrolling carousel.
+
+Hover effects.
+
+Partner categories:
+
+ Governments
+
+ NGOs
+
+ Universities
+
+ Technology Companies
+
+10. Testimonials
+
+Modern testimonial slider.
+
+Include:
+
+ Leaders
+
+ Partners
+
+ Researchers
+
+ Students
+
+Glass cards.
+
+11. Cyber Resource Hub
+
+Resources section with:
+
+ Reports
+
+ Toolkits
+
+ Research Papers
+
+ Videos
+
+ Awareness Guides
+
+Advanced filtering system.
+
+12. News & Insights
+
+Modern blog system.
+
+Include:
+
+ Featured articles
+
+ Categories
+
+ Tags
+
+ Search
+
+13. Contact Section
+
+Include:
+
+ Contact Form
+
+ Email
+
+ Social Media
+
+ Map
+
+14. Footer
+
+Multi-column footer.
+
+Include:
+
+ Quick Links
+
+ Resources
+
+ Policies
+
+ Newsletter
+
+ Social Icons
+
+Advanced UI Requirements
+
+Add:
+
+ Framer Motion animations
+
+ Smooth page transitions
+
+ Scroll-triggered animations
+
+ Hover micro interactions
+
+ Animated backgrounds
+
+ Floating elements
+
+ Premium loading screen
+
+ Glassmorphism
+
+ Modern gradients
+
+ Cursor effects
+
+ Interactive cards
+
+ Parallax scrolling
+
+ Dynamic hero animation
+
+Technical Requirements
+
+Framework:
+
+ Next.js 15
+
+ React 19
+
+ TypeScript
+
+ Tailwind CSS
+
+ Framer Motion
+
+ Shadcn UI
+
+Requirements:
+
+ SEO optimized
+
+ Accessibility compliant
+
+ Production-ready architecture
+
+ Component-based structure
+
+ Optimized images
+
+ Fast loading
+
+ Clean code
+
+ Enterprise-grade UI
+
+Output
+
+Generate:
+
+ Complete homepage
+
+ All inner pages
+
+ Reusable components
+
+ Responsive design
+
+ Full navigation system
+
+ Production-ready frontend code
+
+ Professional cybersecurity organization website ready for deployment

@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "JJvLBJ_dzRirZKgn58cli"
+uri = "file://artifacts/cyberpeace/public/images/about-illustration.png"
+type = "image"
+title = "Abstract global digital illustration"
+
+[[generated]]
+id = "rbsoRtWtDdlZ5-G0ZjdSE"
+uri = "file://artifacts/cyberpeace/public/images/program-1.png"
+type = "image"
+title = "Cybersecurity education network"
+
+[[generated]]
+id = "5SmrnmMuQMzgEYHTYpVXn"
+uri = "file://artifacts/cyberpeace/public/images/program-2.png"
+type = "image"
+title = "AI governance data visualization"
+
+[[generated]]
+id = "d1ZsbSa8oUz_QBr8A9zRr"
+uri = "file://artifacts/cyberpeace/public/images/news-featured.png"
+type = "image"
+title = "High-tech cyber summit"
