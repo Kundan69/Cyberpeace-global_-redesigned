@@ -3,14 +3,14 @@ import { Button } from "@/components/ui/button";
 
 export function News() {
   return (
-    <section className="py-24 relative bg-card border-y border-white/5">
+    <section className="py-24 relative bg-card border-y border-border">
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
-            <h2 className="text-sm font-semibold text-cyan-400 uppercase tracking-widest mb-4">News & Insights</h2>
-            <h3 className="text-3xl md:text-5xl font-display font-bold text-white">Latest Dispatches</h3>
+            <h2 className="text-sm font-semibold text-primary uppercase tracking-widest mb-4">News & Insights</h2>
+            <h3 className="text-3xl md:text-5xl font-display font-bold text-foreground">Latest Dispatches</h3>
           </div>
-          <Button variant="outline" className="border-white/10 text-white hover:bg-white/5">
+          <Button variant="outline" className="border-border text-foreground hover:bg-primary/5">
             View All News
           </Button>
         </div>
@@ -31,7 +31,7 @@ export function News() {
             </div>
             <div className="space-y-3">
               <div className="text-sm text-muted-foreground">October 24, 2024</div>
-              <h4 className="text-3xl font-display font-bold text-white group-hover:text-primary transition-colors">
+              <h4 className="text-3xl font-display font-bold text-foreground group-hover:text-primary transition-colors">
                 CyberPeace Announces $50M Global Initiative for Developing Nations
               </h4>
               <p className="text-muted-foreground text-lg leading-relaxed">
@@ -59,16 +59,16 @@ export function News() {
                 tag: "Impact",
               }
             ].map((news, idx) => (
-              <div key={idx} className="group cursor-pointer flex flex-col justify-center pb-8 border-b border-white/10 last:border-0 last:pb-0">
+              <div key={idx} className="group cursor-pointer flex flex-col justify-center pb-8 border-b border-border last:border-0 last:pb-0">
                 <div className="flex items-center gap-3 mb-3">
-                  <span className="text-xs font-semibold text-cyan-400">{news.tag}</span>
+                  <span className="text-xs font-semibold text-primary">{news.tag}</span>
                   <span className="text-xs text-muted-foreground">•</span>
                   <span className="text-xs text-muted-foreground">{news.date}</span>
                 </div>
-                <h5 className="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors mb-2">
+                <h5 className="text-xl font-bold text-foreground group-hover:text-cyan-400 transition-colors mb-2">
                   {news.title}
                 </h5>
-                <div className="flex items-center text-sm font-medium text-muted-foreground group-hover:text-white transition-colors mt-2">
+                <div className="flex items-center text-sm font-medium text-muted-foreground group-hover:text-primary transition-colors mt-2">
                   Read article <ArrowRight className="w-4 h-4 ml-1" />
                 </div>
               </div>

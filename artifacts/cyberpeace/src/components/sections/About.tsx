@@ -16,7 +16,7 @@ export function About() {
       <div className="container relative z-10 mx-auto px-4">
         <div className="mb-16 text-center max-w-3xl mx-auto">
           <h2 className="text-sm font-semibold text-primary uppercase tracking-widest mb-4">About CyberPeace</h2>
-          <h3 className="text-3xl md:text-5xl font-display font-bold text-white mb-6">Securing the Digital Frontier</h3>
+          <h3 className="text-3xl md:text-5xl font-display font-bold text-foreground mb-6">Securing the Digital Frontier</h3>
           <p className="text-muted-foreground text-lg">
             We are a global NGO dedicated to promoting cyber peace, online safety, and digital trust. Operating at the intersection of technology and human rights, we partner with world leaders to build a resilient cyberspace.
           </p>
@@ -31,12 +31,12 @@ export function About() {
             className="space-y-6"
           >
             {values.map((item, idx) => (
-              <div key={idx} className="group p-6 rounded-2xl bg-card border border-white/5 hover:border-primary/30 transition-all hover:bg-white/[0.02] flex gap-6 items-start">
+              <div key={idx} className="group p-6 rounded-2xl bg-card border border-border hover:border-primary/30 transition-all hover:bg-primary/[0.03] flex gap-6 items-start">
                 <div className="w-12 h-12 shrink-0 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
                   <item.icon className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-display font-bold text-white mb-2">{item.title}</h4>
+                  <h4 className="text-xl font-display font-bold text-foreground mb-2">{item.title}</h4>
                   <p className="text-muted-foreground leading-relaxed">{item.text}</p>
                 </div>
               </div>
@@ -50,7 +50,7 @@ export function About() {
             transition={{ duration: 0.8 }}
             className="relative"
           >
-            <div className="aspect-[4/5] rounded-3xl overflow-hidden border border-white/10 bg-muted/30 relative group">
+            <div className="aspect-[4/5] rounded-3xl overflow-hidden border border-border bg-muted/30 relative group">
               <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent z-10" />
               <img
                 src="/images/about-illustration.png"
@@ -61,7 +61,7 @@ export function About() {
               
               {/* Floating Badge */}
               <div className="absolute bottom-8 left-8 right-8 z-20">
-                <div className="p-4 rounded-xl bg-background/80 backdrop-blur-md border border-white/10 flex items-center gap-4">
+                <div className="p-4 rounded-xl bg-background/80 backdrop-blur-md border border-border flex items-center gap-4">
                   <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary shrink-0">
                     <ShieldCheck className="w-5 h-5" />
                   </div>

@@ -24,9 +24,9 @@ export function Programs() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div className="max-w-2xl">
             <h2 className="text-sm font-semibold text-primary uppercase tracking-widest mb-4">Programs & Projects</h2>
-            <h3 className="text-3xl md:text-5xl font-display font-bold text-white">Active Operations</h3>
+            <h3 className="text-3xl md:text-5xl font-display font-bold text-foreground">Active Operations</h3>
           </div>
-          <Button variant="outline" className="border-white/10 text-white hover:bg-white/5">
+          <Button variant="outline" className="border-border text-foreground hover:bg-primary/5">
             View All Programs
           </Button>
         </div>
@@ -39,7 +39,7 @@ export function Programs() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: idx * 0.2 }}
-              className="group rounded-3xl overflow-hidden bg-card border border-white/10 flex flex-col"
+              className="group rounded-3xl overflow-hidden bg-card border border-border flex flex-col"
             >
               <div className="relative aspect-[16/9] overflow-hidden">
                 <div className="absolute inset-0 bg-background/20 group-hover:bg-transparent transition-colors z-10" />
@@ -48,21 +48,21 @@ export function Programs() {
                   alt={program.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
-                <div className="absolute top-4 left-4 z-20 bg-background/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/10 flex items-center gap-2 text-sm font-medium text-white">
+                <div className="absolute top-4 left-4 z-20 bg-background/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-border flex items-center gap-2 text-sm font-medium text-foreground">
                   <Activity className="w-4 h-4 text-cyan-400" />
                   Active
                 </div>
               </div>
               
               <div className="p-8 flex flex-col flex-1">
-                <h4 className="text-2xl font-display font-bold text-white mb-4">{program.title}</h4>
+                <h4 className="text-2xl font-display font-bold text-foreground mb-4">{program.title}</h4>
                 <p className="text-muted-foreground mb-6 flex-1">{program.desc}</p>
                 
-                <div className="flex items-center justify-between mt-auto pt-6 border-t border-white/10">
+                <div className="flex items-center justify-between mt-auto pt-6 border-t border-border">
                   <div className="text-sm font-medium text-cyan-400">
                     {program.metric}
                   </div>
-                  <Button variant="ghost" className="hover:bg-white/5 text-white p-0 h-auto gap-2">
+                  <Button variant="ghost" className="hover:bg-primary/5 text-foreground p-0 h-auto gap-2">
                     Learn More <ArrowUpRight className="w-4 h-4" />
                   </Button>
                 </div>

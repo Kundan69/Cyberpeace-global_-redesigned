@@ -17,8 +17,8 @@ export function Initiatives() {
     <section id="initiatives" className="py-24 relative bg-card">
       <div className="container mx-auto px-4">
         <div className="mb-16 text-center max-w-3xl mx-auto">
-          <h2 className="text-sm font-semibold text-cyan-400 uppercase tracking-widest mb-4">Core Initiatives</h2>
-          <h3 className="text-3xl md:text-5xl font-display font-bold text-white mb-6">Strategic Focus Areas</h3>
+          <h2 className="text-sm font-semibold text-primary uppercase tracking-widest mb-4">Core Initiatives</h2>
+          <h3 className="text-3xl md:text-5xl font-display font-bold text-foreground mb-6">Strategic Focus Areas</h3>
           <p className="text-muted-foreground text-lg">
             Our multi-pronged approach addresses the complex challenges of the modern digital landscape.
           </p>
@@ -32,16 +32,16 @@ export function Initiatives() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1, duration: 0.5 }}
-              className="group relative p-8 rounded-2xl bg-background border border-white/5 hover:border-primary/50 overflow-hidden"
+              className="group relative p-8 rounded-2xl bg-background border border-border hover:border-primary/50 overflow-hidden"
             >
               {/* Glow effect on hover */}
               <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               
               <div className="relative z-10">
-                <div className="w-14 h-14 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-white group-hover:text-cyan-400 group-hover:border-cyan-400/30 transition-colors mb-6">
+                <div className="w-14 h-14 rounded-xl bg-primary/5 border border-border flex items-center justify-center text-foreground group-hover:text-cyan-400 group-hover:border-cyan-400/30 transition-colors mb-6">
                   <item.icon className="w-7 h-7" />
                 </div>
-                <h4 className="text-xl font-display font-bold text-white mb-3">{item.title}</h4>
+                <h4 className="text-xl font-display font-bold text-foreground mb-3">{item.title}</h4>
                 <p className="text-muted-foreground text-sm leading-relaxed">{item.desc}</p>
               </div>
             </motion.div>

@@ -39,7 +39,7 @@ export function Testimonials() {
     <section className="py-32 relative bg-card">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-display font-bold text-white mb-6">Voices of Impact</h2>
+          <h2 className="text-3xl md:text-5xl font-display font-bold text-foreground mb-6">Voices of Impact</h2>
         </div>
 
         <div className="max-w-6xl mx-auto">
@@ -53,9 +53,9 @@ export function Testimonials() {
             <CarouselContent className="-ml-4">
               {testimonials.map((test, index) => (
                 <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/2">
-                  <div className="p-8 rounded-3xl bg-background border border-white/5 h-full flex flex-col">
+                  <div className="p-8 rounded-3xl bg-background border border-border h-full flex flex-col">
                     <Quote className="w-10 h-10 text-primary/40 mb-6" />
-                    <p className="text-lg md:text-xl text-white/90 leading-relaxed mb-8 flex-1">
+                    <p className="text-lg md:text-xl text-foreground/90 leading-relaxed mb-8 flex-1">
                       "{test.quote}"
                     </p>
                     <div className="flex items-center gap-4 mt-auto">
@@ -72,8 +72,8 @@ export function Testimonials() {
               ))}
             </CarouselContent>
             <div className="flex justify-center gap-4 mt-8">
-              <CarouselPrevious className="relative inset-0 translate-y-0 h-12 w-12 bg-card border-white/10 text-white hover:bg-white/10 hover:text-white" />
-              <CarouselNext className="relative inset-0 translate-y-0 h-12 w-12 bg-card border-white/10 text-white hover:bg-white/10 hover:text-white" />
+              <CarouselPrevious className="relative inset-0 translate-y-0 h-12 w-12 bg-card border-border text-foreground hover:bg-primary/10 hover:text-primary" />
+              <CarouselNext className="relative inset-0 translate-y-0 h-12 w-12 bg-card border-border text-foreground hover:bg-primary/10 hover:text-primary" />
             </div>
           </Carousel>
         </div>

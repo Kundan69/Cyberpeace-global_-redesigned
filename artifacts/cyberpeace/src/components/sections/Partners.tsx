@@ -5,10 +5,10 @@ export function Partners() {
   const partnersRow2 = ["Stanford", "Amnesty International", "IBM Security", "Cloudflare", "European Union", "Palo Alto Networks", "CrowdStrike", "Red Cross"];
 
   return (
-    <section id="partners" className="py-24 relative bg-background overflow-hidden border-y border-white/5">
+    <section id="partners" className="py-24 relative bg-background overflow-hidden border-y border-border">
       <div className="container mx-auto px-4 text-center mb-16">
-        <h2 className="text-sm font-semibold text-cyan-400 uppercase tracking-widest mb-4">Global Network</h2>
-        <h3 className="text-3xl font-display font-bold text-white">Trusted by Leaders Worldwide</h3>
+        <h2 className="text-sm font-semibold text-primary uppercase tracking-widest mb-4">Global Network</h2>
+        <h3 className="text-3xl font-display font-bold text-foreground">Trusted by Leaders Worldwide</h3>
       </div>
 
       <div className="relative flex flex-col gap-6">
@@ -26,7 +26,7 @@ export function Partners() {
             {[...partnersRow1, ...partnersRow1].map((partner, idx) => (
               <div 
                 key={idx}
-                className="px-8 py-4 rounded-xl bg-card border border-white/5 backdrop-blur-md whitespace-nowrap text-lg font-medium text-white/80"
+                className="px-8 py-4 rounded-xl bg-card border border-border backdrop-blur-md whitespace-nowrap text-lg font-medium text-foreground/70"
               >
                 {partner}
               </div>
@@ -44,7 +44,7 @@ export function Partners() {
             {[...partnersRow2, ...partnersRow2].map((partner, idx) => (
               <div 
                 key={idx}
-                className="px-8 py-4 rounded-xl bg-card border border-white/5 backdrop-blur-md whitespace-nowrap text-lg font-medium text-white/80"
+                className="px-8 py-4 rounded-xl bg-card border border-border backdrop-blur-md whitespace-nowrap text-lg font-medium text-foreground/70"
               >
                 {partner}
               </div>

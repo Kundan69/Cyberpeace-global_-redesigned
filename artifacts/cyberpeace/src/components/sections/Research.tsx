@@ -44,8 +44,8 @@ export function Research() {
     <section id="research" className="py-24 relative bg-card">
       <div className="container mx-auto px-4">
         <div className="mb-12 text-center max-w-3xl mx-auto">
-          <h2 className="text-sm font-semibold text-cyan-400 uppercase tracking-widest mb-4">Research & Publications</h2>
-          <h3 className="text-3xl md:text-5xl font-display font-bold text-white mb-6">Actionable Intelligence</h3>
+          <h2 className="text-sm font-semibold text-primary uppercase tracking-widest mb-4">Research & Publications</h2>
+          <h3 className="text-3xl md:text-5xl font-display font-bold text-foreground mb-6">Actionable Intelligence</h3>
         </div>
 
         <div className="max-w-5xl mx-auto">
@@ -58,7 +58,7 @@ export function Research() {
                   className={`px-4 py-2 rounded-full text-sm font-medium transition-colors border ${
                     activeTab === cat 
                       ? "bg-primary text-primary-foreground border-primary" 
-                      : "bg-background text-muted-foreground border-white/10 hover:text-white hover:border-white/20"
+                      : "bg-background text-muted-foreground border-border hover:text-primary hover:border-border/60"
                   }`}
                 >
                   {cat}
@@ -69,7 +69,7 @@ export function Research() {
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
               <Input 
                 placeholder="Search publications..." 
-                className="pl-9 bg-background border-white/10 text-white focus-visible:ring-primary"
+                className="pl-9 bg-background border-border text-foreground focus-visible:ring-primary"
               />
             </div>
           </div>
@@ -82,24 +82,24 @@ export function Research() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.1 }}
-                className="p-6 rounded-2xl bg-background border border-white/5 hover:border-white/20 transition-colors flex flex-col md:flex-row gap-6 items-start md:items-center"
+                className="p-6 rounded-2xl bg-background border border-border hover:border-border/60 transition-colors flex flex-col md:flex-row gap-6 items-start md:items-center"
               >
-                <div className="w-12 h-12 rounded-xl bg-card border border-white/10 flex items-center justify-center text-primary shrink-0">
+                <div className="w-12 h-12 rounded-xl bg-card border border-border flex items-center justify-center text-primary shrink-0">
                   <FileText className="w-6 h-6" />
                 </div>
                 
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-2">
-                    <span className="text-xs font-semibold text-cyan-400 px-2 py-1 bg-cyan-400/10 rounded-md">
+                    <span className="text-xs font-semibold text-primary px-2 py-1 bg-cyan-400/10 rounded-md">
                       {pub.category}
                     </span>
                     <span className="text-xs text-muted-foreground">{pub.date}</span>
                   </div>
-                  <h4 className="text-xl font-bold text-white mb-2">{pub.title}</h4>
+                  <h4 className="text-xl font-bold text-foreground mb-2">{pub.title}</h4>
                   <p className="text-muted-foreground text-sm line-clamp-2">{pub.abstract}</p>
                 </div>
 
-                <Button variant="outline" className="border-white/10 hover:bg-white/5 w-full md:w-auto shrink-0 text-white">
+                <Button variant="outline" className="border-border hover:bg-primary/5 w-full md:w-auto shrink-0 text-foreground">
                   <Download className="w-4 h-4 mr-2" /> Download PDF
                 </Button>
               </motion.div>

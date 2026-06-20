@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export function Footer() {
   return (
-    <footer className="bg-card border-t border-white/5 pt-20 pb-10">
+    <footer className="bg-card border-t border-border pt-20 pb-10">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
           {/* Brand Col */}
@@ -13,7 +13,7 @@ export function Footer() {
               <div className="w-8 h-8 rounded-lg bg-primary/20 border border-primary/30 flex items-center justify-center text-primary">
                 <Shield className="w-5 h-5" />
               </div>
-              <span className="font-display font-bold text-xl tracking-tight text-white">
+              <span className="font-display font-bold text-xl tracking-tight text-foreground">
                 Cyber<span className="text-primary">Peace</span>
               </span>
             </a>
@@ -23,7 +23,7 @@ export function Footer() {
             <div className="flex gap-2">
               <Input 
                 placeholder="Subscribe to newsletter" 
-                className="bg-background border-white/10 text-white h-10 w-full max-w-[240px]"
+                className="bg-background border-border text-foreground h-10 w-full max-w-[240px]"
               />
               <Button className="bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4">
                 Subscribe
@@ -65,7 +65,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
+        <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
           <p>© {new Date().getFullYear()} CyberPeace Global NGO. All rights reserved.</p>
           <p>Made with ❤️ for a safer digital world.</p>
         </div>

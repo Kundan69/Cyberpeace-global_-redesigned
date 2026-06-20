@@ -87,31 +87,32 @@ export function Hero() {
 
       // Outer glow halo
       const outerGlow = ctx.createRadialGradient(cx, cy, r * 0.7, cx, cy, r * 1.6);
-      outerGlow.addColorStop(0, "rgba(0, 200, 255, 0.08)");
-      outerGlow.addColorStop(0.5, "rgba(100, 80, 255, 0.04)");
+      outerGlow.addColorStop(0, "rgba(37, 99, 235, 0.1)");
+      outerGlow.addColorStop(0.5, "rgba(99, 102, 241, 0.05)");
       outerGlow.addColorStop(1, "transparent");
       ctx.fillStyle = outerGlow;
       ctx.beginPath();
       ctx.arc(cx, cy, r * 1.6, 0, Math.PI * 2);
       ctx.fill();
 
-      // Inner atmosphere glow
-      const innerGlow = ctx.createRadialGradient(cx - r * 0.2, cy - r * 0.2, 0, cx, cy, r);
-      innerGlow.addColorStop(0, "rgba(30, 100, 200, 0.25)");
-      innerGlow.addColorStop(0.5, "rgba(10, 40, 120, 0.2)");
-      innerGlow.addColorStop(1, "rgba(0, 10, 40, 0.8)");
+      // Inner atmosphere — light blue sphere
+      const innerGlow = ctx.createRadialGradient(cx - r * 0.25, cy - r * 0.25, 0, cx, cy, r);
+      innerGlow.addColorStop(0, "rgba(219, 234, 254, 0.95)");
+      innerGlow.addColorStop(0.4, "rgba(191, 219, 254, 0.85)");
+      innerGlow.addColorStop(0.75, "rgba(147, 197, 253, 0.7)");
+      innerGlow.addColorStop(1, "rgba(59, 130, 246, 0.5)");
       ctx.beginPath();
       ctx.arc(cx, cy, r, 0, Math.PI * 2);
       ctx.fillStyle = innerGlow;
       ctx.fill();
 
       // Globe border glow
-      const borderGrad = ctx.createRadialGradient(cx, cy, r - 2, cx, cy, r + 8);
-      borderGrad.addColorStop(0, "rgba(0, 200, 255, 0.6)");
-      borderGrad.addColorStop(1, "rgba(0, 100, 255, 0)");
+      const borderGrad = ctx.createRadialGradient(cx, cy, r - 2, cx, cy, r + 10);
+      borderGrad.addColorStop(0, "rgba(37, 99, 235, 0.7)");
+      borderGrad.addColorStop(1, "rgba(37, 99, 235, 0)");
       ctx.beginPath();
       ctx.arc(cx, cy, r, 0, Math.PI * 2);
-      ctx.strokeStyle = borderGrad;
+      ctx.strokeStyle = "rgba(37, 99, 235, 0.4)";
       ctx.lineWidth = 1.5;
       ctx.stroke();
 
@@ -127,9 +128,7 @@ export function Hero() {
         ctx.beginPath();
         ctx.ellipse(cx, cy - ry + r * Math.cos(phi), rx, Math.abs(ry * 0.15), 0, 0, Math.PI * 2);
 
-        const lineAlpha = lat === 0 ? 0.4 : 0.12;
-        ctx.strokeStyle = `rgba(0, 180, 255, ${lineAlpha})`;
-        ctx.lineWidth = lat === 0 ? 1 : 0.5;
+        const lineAlpha = lat === 0 ? 0.5 : 0.2;
 
         const steps = 80;
         ctx.beginPath();
@@ -139,7 +138,7 @@ export function Hero() {
           if (step === 0 || !visible) ctx.moveTo(x, y);
           else ctx.lineTo(x, y);
         }
-        ctx.strokeStyle = `rgba(0, 180, 255, ${lineAlpha})`;
+        ctx.strokeStyle = `rgba(37, 99, 235, ${lineAlpha})`;
         ctx.lineWidth = lat === 0 ? 0.8 : 0.4;
         ctx.stroke();
       }
@@ -236,7 +235,7 @@ export function Hero() {
     <section
       id="home"
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
-      style={{ background: "radial-gradient(ellipse 80% 60% at 50% 40%, #050d1f 0%, #020508 60%, #000 100%)" }}
+      style={{ background: "radial-gradient(ellipse 100% 80% at 50% 0%, #dbeafe 0%, #eff6ff 35%, #f0f7ff 60%, #ffffff 100%)" }}
     >
       {/* Light rays background */}
       <div className="absolute inset-0 z-0 pointer-events-none">
@@ -248,7 +247,7 @@ export function Hero() {
               width: "120vmax",
               height: "1px",
               transform: `translateY(-50%) rotate(${i * 30}deg)`,
-              background: `linear-gradient(to right, transparent 0%, rgba(0,${80 + i * 8},${180 + i * 6},0.06) 30%, transparent 100%)`,
+              background: `linear-gradient(to right, transparent 0%, rgba(37,${99 + i * 6},${235 - i * 4},0.08) 30%, transparent 100%)`,
             }}
           />
         ))}
@@ -258,15 +257,15 @@ export function Hero() {
           style={{
             width: "60vmin",
             height: "60vmin",
-            background: "radial-gradient(circle, rgba(0,100,255,0.12) 0%, rgba(80,0,200,0.06) 40%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(59,130,246,0.15) 0%, rgba(96,165,250,0.08) 40%, transparent 70%)",
             filter: "blur(40px)",
           }}
         />
         {/* Subtle grid */}
         <div
-          className="absolute inset-0 opacity-[0.03]"
+          className="absolute inset-0 opacity-[0.04]"
           style={{
-            backgroundImage: "linear-gradient(rgba(0,150,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(0,150,255,1) 1px, transparent 1px)",
+            backgroundImage: "linear-gradient(rgba(37,99,235,1) 1px, transparent 1px), linear-gradient(90deg, rgba(37,99,235,1) 1px, transparent 1px)",
             backgroundSize: "60px 60px",
           }}
         />
@@ -280,18 +279,18 @@ export function Hero() {
       ].map((s, i) => (
         <motion.div
           key={i}
-          className="absolute hidden lg:block rounded-xl border border-white/5 overflow-hidden z-10"
+          className="absolute hidden lg:block rounded-xl border border-border overflow-hidden z-10"
           style={{ top: s.top, right: s.right, bottom: s.bottom, width: s.w, height: "70px", rotate: s.rotate }}
           animate={{ y: [0, -8, 0], opacity: [0.3, 0.55, 0.3] }}
           transition={{ duration: 4 + i * 1.2, repeat: Infinity, ease: "easeInOut" }}
         >
-          <div className="w-full h-full" style={{ background: "rgba(0,30,80,0.5)", backdropFilter: "blur(12px)" }}>
+          <div className="w-full h-full" style={{ background: "rgba(239,246,255,0.85)", backdropFilter: "blur(12px)" }}>
             <div className="flex flex-col gap-1 p-2">
-              <div className="h-1.5 w-16 rounded bg-cyan-400/30" />
-              <div className="h-1 w-10 rounded bg-blue-400/20" />
+              <div className="h-1.5 w-16 rounded" style={{ background: "rgba(37,99,235,0.3)" }} />
+              <div className="h-1 w-10 rounded" style={{ background: "rgba(37,99,235,0.15)" }} />
               <div className="flex gap-1 mt-1">
                 {[...Array(5)].map((_, j) => (
-                  <div key={j} className="h-4 flex-1 rounded-sm" style={{ background: `rgba(0,${150 + j * 20},255,${0.15 + j * 0.05})` }} />
+                  <div key={j} className="h-4 flex-1 rounded-sm" style={{ background: `rgba(37,${99 + j * 15},235,${0.15 + j * 0.06})` }} />
                 ))}
               </div>
             </div>
@@ -410,14 +409,14 @@ export function Hero() {
           transition={{ delay: 0.4, duration: 0.9 }}
         >
           <div
-            className="rounded-2xl border border-white/10 p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-5"
-            style={{ background: "rgba(5, 15, 40, 0.75)", backdropFilter: "blur(20px)", boxShadow: "0 0 40px rgba(0,80,200,0.12), inset 0 1px 0 rgba(255,255,255,0.06)" }}
+            className="rounded-2xl border border-border p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-5"
+            style={{ background: "rgba(255,255,255,0.85)", backdropFilter: "blur(20px)", boxShadow: "0 8px 40px rgba(37,99,235,0.12), inset 0 1px 0 rgba(255,255,255,0.9)" }}
           >
             <div className="flex-1">
-              <h1 className="text-xl md:text-2xl font-bold text-white leading-snug mb-2">
+              <h1 className="text-xl md:text-2xl font-bold text-foreground leading-snug mb-2">
                 A Web of Peace, Trust and Safety
               </h1>
-              <p className="text-sm text-slate-400 leading-relaxed max-w-md">
+              <p className="text-sm text-muted-foreground leading-relaxed max-w-md">
                 Empowering citizens, governments, businesses and youth through cybersecurity awareness, digital trust and cyber resilience.
               </p>
             </div>
@@ -428,8 +427,8 @@ export function Hero() {
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-white cursor-pointer"
                 style={{
-                  background: "linear-gradient(135deg, #6d28d9 0%, #2563eb 50%, #06b6d4 100%)",
-                  boxShadow: "0 0 24px rgba(99,102,241,0.5)",
+                  background: "linear-gradient(135deg, #1d4ed8 0%, #2563eb 50%, #0891b2 100%)",
+                  boxShadow: "0 4px 20px rgba(37,99,235,0.4)",
                 }}
                 data-testid="button-explore-initiatives"
               >
@@ -440,8 +439,8 @@ export function Hero() {
                 href="#contact"
                 whileHover={{ scale: 1.04 }}
                 whileTap={{ scale: 0.97 }}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-slate-300 cursor-pointer border border-white/15"
-                style={{ background: "rgba(255,255,255,0.05)", backdropFilter: "blur(8px)" }}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-foreground cursor-pointer border border-border"
+                style={{ background: "rgba(239,246,255,0.7)", backdropFilter: "blur(8px)" }}
                 data-testid="button-partner-with-us"
               >
                 Partner With Us
@@ -475,21 +474,21 @@ function StatCard({ stat }: { stat: typeof STATS[0] }) {
   return (
     <motion.div
       whileHover={{ scale: 1.05, y: -2 }}
-      className="rounded-xl border border-white/10 px-4 py-3 min-w-[120px]"
+      className="rounded-xl border border-border px-4 py-3 min-w-[120px]"
       style={{
-        background: "rgba(5, 15, 45, 0.7)",
+        background: "rgba(255,255,255,0.88)",
         backdropFilter: "blur(16px)",
-        boxShadow: "0 0 20px rgba(0,100,255,0.08), inset 0 1px 0 rgba(255,255,255,0.07)",
+        boxShadow: "0 4px 20px rgba(37,99,235,0.1), inset 0 1px 0 rgba(255,255,255,1)",
       }}
       data-testid={`stat-card-${stat.label.toLowerCase().replace(/\s+/g, '-')}`}
     >
       <div className="flex items-center gap-2 mb-1">
-        <Icon className="w-3.5 h-3.5 text-cyan-400" />
-        <span className="text-[10px] uppercase tracking-widest text-slate-400 font-semibold">{stat.label}</span>
+        <Icon className="w-3.5 h-3.5 text-primary" />
+        <span className="text-[10px] uppercase tracking-widest text-muted-foreground font-semibold">{stat.label}</span>
       </div>
       <div
         className="text-2xl font-bold"
-        style={{ background: "linear-gradient(135deg, #60efff, #3b82f6)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}
+        style={{ background: "linear-gradient(135deg, #1d4ed8, #0891b2)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}
       >
         {stat.value}
       </div>

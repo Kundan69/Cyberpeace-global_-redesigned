@@ -40,14 +40,14 @@ export function Events() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div className="max-w-2xl">
             <h2 className="text-sm font-semibold text-primary uppercase tracking-widest mb-4">Events & Gatherings</h2>
-            <h3 className="text-3xl md:text-5xl font-display font-bold text-white">Convene. Collaborate. Protect.</h3>
+            <h3 className="text-3xl md:text-5xl font-display font-bold text-foreground">Convene. Collaborate. Protect.</h3>
           </div>
-          <Button variant="outline" className="border-white/10 text-white hover:bg-white/5">
+          <Button variant="outline" className="border-border text-foreground hover:bg-primary/5">
             Full Calendar
           </Button>
         </div>
 
-        <div className="relative border-l border-white/10 ml-4 md:ml-8 pl-8 md:pl-12 space-y-12">
+        <div className="relative border-l border-border ml-4 md:ml-8 pl-8 md:pl-12 space-y-12">
           {events.map((evt, idx) => (
             <motion.div
               key={idx}
@@ -62,12 +62,12 @@ export function Events() {
               
               <div className={`p-6 md:p-8 rounded-2xl border transition-colors flex flex-col md:flex-row gap-6 justify-between items-start md:items-center ${
                 evt.status === 'upcoming' 
-                  ? 'bg-card border-white/10 hover:border-primary/50' 
-                  : 'bg-background border-white/5 opacity-60'
+                  ? 'bg-card border-border hover:border-primary/50' 
+                  : 'bg-background border-border opacity-60'
               }`}>
                 <div className="space-y-4 flex-1">
                   <div className="flex flex-wrap items-center gap-3">
-                    <span className="px-3 py-1 text-xs font-semibold rounded-full bg-white/5 text-white">
+                    <span className="px-3 py-1 text-xs font-semibold rounded-full bg-primary/5 text-foreground">
                       {evt.type}
                     </span>
                     {evt.status === 'upcoming' && (
@@ -75,7 +75,7 @@ export function Events() {
                     )}
                   </div>
                   
-                  <h4 className="text-2xl font-display font-bold text-white">{evt.title}</h4>
+                  <h4 className="text-2xl font-display font-bold text-foreground">{evt.title}</h4>
                   
                   <div className="flex flex-col sm:flex-row sm:items-center gap-4 text-sm text-muted-foreground">
                     <div className="flex items-center gap-2">
@@ -92,7 +92,7 @@ export function Events() {
                     Register Now
                   </Button>
                 ) : (
-                  <Button variant="outline" className="w-full md:w-auto border-white/10 hover:bg-white/5 text-white">
+                  <Button variant="outline" className="w-full md:w-auto border-border hover:bg-primary/5 text-foreground">
                     View Recap
                   </Button>
                 )}

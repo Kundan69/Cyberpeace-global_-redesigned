@@ -35,7 +35,7 @@ export function ImpactStats() {
   ];
 
   return (
-    <section className="py-20 border-y border-white/5 bg-background/50 backdrop-blur-sm relative z-10">
+    <section className="py-20 border-y border-border bg-background/50 backdrop-blur-sm relative z-10">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
           {stats.map((stat, idx) => (
@@ -51,7 +51,7 @@ export function ImpactStats() {
                 <stat.icon className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="text-4xl md:text-5xl font-display font-bold text-white mb-2">
+                <h3 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-2">
                   <Counter from={0} to={stat.value} suffix={stat.suffix} />
                 </h3>
                 <p className="text-sm font-medium text-muted-foreground uppercase tracking-wider">
