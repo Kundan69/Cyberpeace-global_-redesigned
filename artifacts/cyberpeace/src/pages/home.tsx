@@ -1,37 +1,30 @@
-import { Navbar } from "@/components/sections/Navbar";
-import { Hero } from "@/components/sections/Hero";
-import { ImpactStats } from "@/components/sections/ImpactStats";
-import { About } from "@/components/sections/About";
-import { Initiatives } from "@/components/sections/Initiatives";
-import { Programs } from "@/components/sections/Programs";
-import { Research } from "@/components/sections/Research";
-import { Events } from "@/components/sections/Events";
-import { Partners } from "@/components/sections/Partners";
-import { Testimonials } from "@/components/sections/Testimonials";
-import { ResourceHub } from "@/components/sections/ResourceHub";
-import { News } from "@/components/sections/News";
-import { Contact } from "@/components/sections/Contact";
-import { Footer } from "@/components/sections/Footer";
+import { PageLayout } from "@/components/layout/PageLayout";
+import { HeroSection } from "@/components/home/HeroSection";
+import { ImpactStatsSection } from "@/components/home/ImpactStatsSection";
+import { AboutSection } from "@/components/home/AboutSection";
+import { InitiativesSection } from "@/components/home/InitiativesSection";
+import { ProgramsSection } from "@/components/home/ProgramsSection";
+import { GlobalImpactSection } from "@/components/home/GlobalImpactSection";
+import { PartnersSection } from "@/components/home/PartnersSection";
+import { ResearchSection } from "@/components/home/ResearchSection";
+import { EventsSection } from "@/components/home/EventsSection";
+import { TestimonialsSection } from "@/components/home/TestimonialsSection";
+import { ContactCTASection } from "@/components/home/ContactCTASection";
 
 export default function Home() {
   return (
-    <div className="bg-background text-foreground min-h-screen font-sans antialiased selection:bg-primary/30 selection:text-primary overflow-x-hidden">
-      <Navbar />
-      <main>
-        <Hero />
-        <ImpactStats />
-        <About />
-        <Initiatives />
-        <Programs />
-        <Research />
-        <Events />
-        <Partners />
-        <Testimonials />
-        <ResourceHub />
-        <News />
-        <Contact />
-      </main>
-      <Footer />
-    </div>
+    <PageLayout>
+      <HeroSection />
+      <ImpactStatsSection />
+      <AboutSection />
+      <InitiativesSection />
+      <ProgramsSection />
+      <GlobalImpactSection />
+      <PartnersSection />
+      <ResearchSection />
+      <EventsSection />
+      <TestimonialsSection />
+      <ContactCTASection />
+    </PageLayout>
   );
 }

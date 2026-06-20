@@ -1,0 +1,260 @@
+Build a complete production-ready redesign of the CyberPeace Global website using the exact visual quality, motion system, interaction patterns, layout sophistication, premium spacing, scrolling experience, and immersive feel inspired by the Zenvix website template.
+
+IMPORTANT:
+
+Do NOT create a generic NGO website.
+
+The final result must feel like a premium futuristic enterprise cybersecurity platform similar to:
+
+Zenvix
+Apple
+Stripe
+Linear
+Vercel
+Raycast
+Palo Alto Networks
+Cloudflare
+
+The website must immediately communicate:
+
+Cybersecurity
+Digital Trust
+AI Security
+Innovation
+Global Impact
+Design Direction
+
+Use:
+
+Dark futuristic theme
+Premium glassmorphism
+Floating gradients
+Soft glowing effects
+Modern typography
+Large visual storytelling sections
+Premium enterprise design language
+Clean white text
+Electric blue highlights
+Deep black background
+Dynamic lighting effects
+
+Color Palette:
+
+#050816
+#0A1025
+#00D4FF
+#3B82F6
+#FFFFFF
+#8B5CF6
+Hero Section
+
+Create a full-screen immersive hero.
+
+Include:
+
+Large animated 3D globe
+Floating cybersecurity nodes
+Digital trust network visualization
+AI-powered particle system
+Interactive background
+
+Headline:
+
+"Building a Safer Digital Future"
+
+Subheadline:
+
+Empowering citizens, governments, businesses and youth through cybersecurity awareness, digital trust and cyber resilience.
+
+Buttons:
+
+Explore Initiatives
+Join the Movement
+3D Scrolling Experience
+
+Implement premium scroll interactions inspired by Zenvix.
+
+Include:
+
+Section Reveal Animations
+
+As user scrolls:
+
+Sections fade in
+Scale up smoothly
+Blur to sharp transitions
+Parallax movement
+3D Card Animations
+
+Cards should:
+
+Rotate slightly on hover
+Move toward cursor
+Cast dynamic shadows
+Glow on interaction
+Layered Depth Effects
+
+Create:
+
+Foreground layer
+Midground layer
+Background layer
+
+All moving at different speeds.
+
+Scroll Driven Storytelling
+
+Every section should feel connected.
+
+Elements should:
+
+Enter from different directions
+Animate progressively
+Create depth illusion
+Interactive Mouse Effects
+
+Implement:
+
+Cursor glow
+Cursor follower
+Magnetic buttons
+Hover distortion
+Interactive lighting
+Homepage Sections
+Premium Navbar
+Transparent
+Glassmorphism
+Sticky
+Animated menu indicators
+Impact Section
+
+Animated counters.
+
+3D floating metric cards.
+
+About Section
+
+Interactive timeline.
+
+Animated storytelling.
+
+Initiatives Section
+
+3D tilt cards.
+
+Glassmorphism cards.
+
+Hover transformations.
+
+Programs Section
+
+Large showcase cards.
+
+Image reveal animations.
+
+Scroll-triggered transitions.
+
+Global Impact Map
+
+Interactive world map.
+
+Animated country markers.
+
+Connection lines.
+
+Real-time visualizations.
+
+Partners Section
+
+Auto-scrolling logo wall.
+
+3D hover interactions.
+
+Research Section
+
+Modern publication cards.
+
+Smooth reveal effects.
+
+Events Section
+
+Interactive timeline.
+
+Dynamic animations.
+
+Testimonials
+
+Infinite scrolling slider.
+
+Glass cards.
+
+Contact Section
+
+Modern enterprise contact experience.
+
+Motion System
+
+Use Framer Motion extensively.
+
+Add:
+
+Scroll-triggered animations
+Page transitions
+Stagger animations
+Mouse-follow effects
+Parallax movement
+Floating objects
+3D transforms
+Dynamic perspective effects
+Smooth easing curves
+Premium interaction feedback
+
+Animation quality must match premium award-winning websites.
+
+Technical Requirements
+
+Framework:
+
+Next.js 15
+React 19
+TypeScript
+Tailwind CSS
+Framer Motion
+Three.js
+React Three Fiber
+GSAP
+Lenis Smooth Scroll
+Shadcn UI
+Performance Requirements
+
+Maintain:
+
+90+ Lighthouse score
+Responsive design
+SEO optimized
+Accessibility compliant
+Optimized animations
+Mobile-friendly interactions
+Output
+
+Generate:
+
+Complete homepage
+About page
+Initiatives page
+Programs page
+Research page
+Events page
+Contact page
+
+Include:
+
+Reusable components
+Folder structure
+Production-ready code
+All animations
+3D interactions
+Scroll storytelling effects
+Enterprise-level UI
+
+The final website should feel identical in quality, motion sophistication, premium aesthetics, and immersive user experience to modern award-winning Webflow websites such as Zenvix, while being customized for CyberPeace Global and cybersecurity-focused digital trust initiatives.

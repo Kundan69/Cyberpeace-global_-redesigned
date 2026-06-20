@@ -24,3 +24,15 @@ id = "d1ZsbSa8oUz_QBr8A9zRr"
 uri = "file://artifacts/cyberpeace/public/images/news-featured.png"
 type = "image"
 title = "High-tech cyber summit"
+
+[[generated]]
+id = "yR_b17bw6bk4z2YVU2JaH"
+uri = "file://artifacts/cyberpeace/public/images/programs-1.png"
+type = "image"
+title = "Cybersecurity abstract shield"
+
+[[generated]]
+id = "xMknt8xMzU61yAbqTMxrh"
+uri = "file://artifacts/cyberpeace/public/images/programs-2.png"
+type = "image"
+title = "Digital network globe"
